@@ -1,5 +1,8 @@
 # AGENTS.md · GitHub Desktop/linux-May-box
 
+<!-- OPS-SCRIPT-RULE（_ops\stamp-rule.ps1 维护，勿手改） -->
+> **但凡有操作，都要对应相对应的脚本。**
+
 ## 开始工作
 
 1. 先读本目录 `README.md`。

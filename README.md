@@ -1,5 +1,8 @@
 # linux-May-box
 
+<!-- OPS-SCRIPT-RULE（_ops\stamp-rule.ps1 维护，勿手改） -->
+> **但凡有操作，都要对应相对应的脚本。**
+
 基于定制版 [sing-box](https://sing-box.sagernet.org/) 的 Linux 旁路由透明代理方案，sing-box 自带 Web 管理面板（端口 8080），支持多协议代理导入、设备分流、一键测速。
 
 ## 目录结构
